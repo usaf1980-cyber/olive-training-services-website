@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OLIVE Academy — Trained by people who run plants</title>
+  <meta name="claude:search" content="Prototype website for an industrial training academy: course catalogue with filters, annual training calendar, online seat booking with payment options and invoices, in-house training and quotation requests, a GCC pre-deployment track and certificate verification. Includes a staff admin panel with leads, bookings, courses, sessions and reports, plus an upload area where Excel or CSV files and photos update the calendar, courses, trainers and certificates. Olive-green corporate training portal, similar to a course booking and lead-generation site.">
+  <meta name="description" content="OLIVE Academy by OLIVE TS Training Services: 100 industrial HSE, operations and maintenance courses backed by FFC's 40+ years of ammonia plant experience. Book seats, request in-house training, verify certificates.">
+  <meta name="theme-color" content="#1f2a12">
+  <meta property="og:title" content="OLIVE Academy — Trained by people who run plants">
+  <meta property="og:description" content="Industrial training backed by 40+ years of ammonia plant operations and maintenance.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233e5622'/%3E%3Cpath d='M18 44c4-16 16-26 30-28-2 14-12 26-28 30' fill='%23d9a92e'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Analytics: add GA4 (gtag.js) and Meta Pixel snippets here with the OLIVE TS property IDs.
+       Conversion events are already pushed to window.dataLayer: generate_lead, purchase, whatsapp_click, verify_certificate, file_download. -->
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"EducationalOrganization","name":"OLIVE Academy — OLIVE TS Training Services","slogan":"Trained by people who run plants","url":"https://academy.olivets.com.pk/","email":"training@olivets.com.pk","areaServed":"PK"}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="topbar"><div class="wrap">
+    <span>Backed by FFC · 40+ years of ammonia plant operations &amp; maintenance</span>
+    <span class="contacts" id="top-contacts"></span>
+  </div></div>
+  <div class="banner" id="banner" role="status"></div>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="#/" aria-label="OLIVE Academy home">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#3e5622"/><path d="M16 46c4-17 17-28 32-30-2 15-13 27-30 31" fill="#d9a92e"/><path d="M18 46c8-8 16-16 26-25" stroke="#1f2a12" stroke-width="2.4" fill="none"/></svg>
+        <span><b>OLIVE Academy</b><small>OLIVE TS Training Services</small></span>
+      </a>
+      <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="main" id="nav" aria-label="Main">
+        <ul>
+          <li><a href="#/courses">Courses</a></li>
+          <li><a href="#/calendar">Calendar</a></li>
+          <li><a href="#/in-house">In-house training</a></li>
+          <li><a href="#/gcc">GCC track</a></li>
+          <li><a href="#/verify">Verify certificate</a></li>
+          <li><a href="#/about">About</a></li>
+          <li><a href="#/contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="btn gold cta-head" href="#/calendar">Reserve a seat</a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1"></main>
+
+  <footer class="site">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <h4>OLIVE Academy</h4>
+          <p>The training arm of OLIVE TS. Trained by people who run plants — backed by FFC's 40+ years of ammonia plant operations and maintenance.</p>
+          <p class="small">Bureau Veritas certified IMS (ISO 9001) · NAVTTC / TEVTA accredited</p>
+        </div>
+        <div>
+          <h4>Training</h4>
+          <ul>
+            <li><a href="#/courses">Course catalogue</a></li>
+            <li><a href="#/calendar">Training calendar</a></li>
+            <li><a href="#/in-house">In-house training</a></li>
+            <li><a href="#/quote">Request a quotation</a></li>
+            <li><a href="#/gcc">GCC Pre-Deployment</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#/about">About &amp; accreditation</a></li>
+            <li><a href="#/trainers">Trainers</a></li>
+            <li><a href="#/blog">News &amp; articles</a></li>
+            <li><a href="#/downloads">Downloads</a></li>
+            <li><a href="#/verify">Verify a certificate</a></li>
+            <li><a href="#/contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Monthly course announcements</h4>
+          <form id="newsletter" novalidate>
+            <div class="field"><label for="nl-email" class="sr">Email</label><input id="nl-email" type="email" required placeholder="Your work email" autocomplete="email"></div>
+            <label class="check small"><input type="checkbox" required> I agree to receive course announcements. Unsubscribe any time.</label>
+            <p><button class="btn gold sm" type="submit">Subscribe</button></p>
+            <p class="small" id="nl-msg" role="status"></p>
+          </form>
+        </div>
+      </div>
+      <div class="legal">
+        <span>© <span id="year"></span> OLIVE TS Training Services. All rights reserved.</span>
+        <span><a href="#/policies/privacy">Privacy</a> · <a href="#/policies/refunds">Refunds &amp; cancellation</a> · <a href="#/policies/terms">Booking terms</a> · <a href="#/admin">Staff login</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" id="wa-float" href="#" target="_blank" rel="noopener" aria-label="Talk to us on WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.2c-2 0-3.9-.6-5.5-1.6l-.4-.2-4.1 1.2 1.2-4-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.7C5.2 9.7 10 5 16 5s10.8 4.8 10.8 10.7S22 26.2 16 26.2zm5.9-8c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1.1-1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.1 2.9 1.1 3.5.9 4.1.9.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.3-.3-.4-.6-.5z"/></svg>
+  </a>
+  <nav class="cta-bar" aria-label="Quick actions">
+    <a href="#/calendar">Reserve a seat</a>
+    <a href="#/in-house">In-house training</a>
+    <a href="#" id="wa-bar" target="_blank" rel="noopener">WhatsApp</a>
+  </nav>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/uploads.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
